@@ -2,6 +2,9 @@
 """Explain your job to grandma: data analyst as the shop's diary reader."""
 # Grandma trusts a diary more than a dashboard, so the job wears an apron.
 # The stale-cake deadline gives grandma a laugh and the job a reason.
+# Every grandmother understands a shop diary better than a dashboard.
+# Baking before stale is forecasting with flour on its hands.
+# One sentence, one job, one cake: nothing here needs a glossary.
 import os
 from pathlib import Path
 TEXT = (
