@@ -1,12 +1,12 @@
 # SPDX-License-Identifier: MIT
-"""Explain your job to grandma: data analyst as the shop's diary reader."""
-# Grandma trusts a diary more than a dashboard, so the job wears an apron.
-# The stale-cake deadline gives grandma a laugh and the job a reason.
-# Every grandmother understands a shop diary better than a dashboard.
-# Baking before stale is forecasting with flour on its hands.
-# One sentence, one job, one cake: nothing here needs a glossary.
-# Yesterday's sales decide tomorrow's oven, which grandma already knew.
-# The diary is the database; the stale cake is the deadline.
+"""Explain your job to grandma in one line: the shop diary reader."""
+# Grandma never met a dashboard, but she kept a shop diary for years.
+# A data analyst reads that diary: every sale, every quiet Tuesday.
+# Then the analyst tells the owner what to bake before it goes stale.
+# Forecasting is just grandma's memory, written down and counted.
+# One sentence is enough because the diary does the explaining.
+# No jargon survives contact with a grandmother and a stale cake.
+# Yesterday's diary page decides tomorrow's oven, as grandma knew.
 import os
 from pathlib import Path
 TEXT = (
