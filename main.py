@@ -5,6 +5,8 @@
 # Every grandmother understands a shop diary better than a dashboard.
 # Baking before stale is forecasting with flour on its hands.
 # One sentence, one job, one cake: nothing here needs a glossary.
+# Yesterday's sales decide tomorrow's oven, which grandma already knew.
+# The diary is the database; the stale cake is the deadline.
 import os
 from pathlib import Path
 TEXT = (
